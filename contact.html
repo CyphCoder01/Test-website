@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Contact — Valley Freight</title>
+<meta name="description" content="Reach Valley Freight offices in Beitbridge, Harare, Forbes Border and Chirundu. Email info@valleyfreight.co.zw." />
+<meta property="og:title" content="Contact Valley Freight" />
+<meta property="og:description" content="Four Zimbabwean offices at strategic border and city locations. Send us an email." />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header class="page-header">
+  <div class="container">
+    <span class="eyebrow chip rise">Get in touch</span>
+    <h1 class="rise d1">Contact</h1>
+    <p class="rise d2">Talk to the office nearest you — or send us a message and our operations team will respond within one working day.</p>
+  </div>
+</header>
+
+<section>
+  <div class="container">
+    <div class="section-head reveal">
+      <div>
+        <span class="eyebrow">Our network</span>
+        <h2>Four offices, one team</h2>
+      </div>
+      <div class="rule"></div>
+    </div>
+
+    <div class="offices-grid">
+      <article class="office-card primary reveal">
+        <span class="eyebrow">Main Office</span>
+        <h3>Beitbridge</h3>
+        <p>Office No.3 Terricave Complex, 529 Great North Rd, Beitbridge, Zimbabwe</p>
+        <div class="office-phones"><a href="tel:+263852323926">+263 852 323 926</a></div>
+        <a class="office-email" href="mailto:info@valleyfreight.co.zw" style="color:#fff">info@valleyfreight.co.zw</a>
+      </article>
+
+      <article class="office-card reveal">
+        <span class="eyebrow">National Hub</span>
+        <h3>Harare</h3>
+        <p>No.33 corner St David &amp; Airport road, Harare, Zimbabwe</p>
+        <div class="office-phones">
+          <a href="tel:+263242571524">+263 242 571 524</a>
+          <a href="tel:+263719498619">+263 719 498 619</a>
+          <a href="tel:+263772498619">+263 772 498 619</a>
+        </div>
+        <a class="office-email" href="mailto:operations@valleyfreight.co.zw">operations@valleyfreight.co.zw</a>
+      </article>
+
+      <article class="office-card reveal">
+        <span class="eyebrow">Border Office</span>
+        <h3>Forbes Border</h3>
+        <p>Office No Hellen Drive, Nyakamete, Mutare, Zimbabwe</p>
+      </article>
+
+      <article class="office-card reveal">
+        <span class="eyebrow">Border Office</span>
+        <h3>Chirundu</h3>
+        <p>Chirundu Office, Chirundu Motel, Chirundu, Zimbabwe</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="contact-band">
+  <div class="container">
+    <div class="contact-grid">
+      <div class="contact-text reveal">
+        <span class="eyebrow">Send an email</span>
+        <h2>Let's move your cargo.</h2>
+        <p>Share a few details about your consignment and we'll come back with a route and a quote.</p>
+        <div class="contact-emails">
+          <div><div class="lbl">General</div><a href="mailto:info@valleyfreight.co.zw">info@valleyfreight.co.zw</a></div>
+          <div><div class="lbl">Operations</div><a href="mailto:operations@valleyfreight.co.zw">operations@valleyfreight.co.zw</a></div>
+        </div>
+      </div>
+
+      <div class="reveal">
+        <form class="contact-form" id="contactForm">
+          <div class="field"><label for="name">Your name</label><input id="name" name="name" required /></div>
+          <div class="field"><label for="email">Email address</label><input id="email" name="email" type="email" required /></div>
+          <div class="field"><label for="subject">Subject</label><input id="subject" name="subject" /></div>
+          <div class="field"><label for="message">Message</label><textarea id="message" name="message" rows="5" required></textarea></div>
+          <button type="submit" class="form-submit">Send message <span class="arrow" style="background:#fff"></span></button>
+        </form>
+        <div class="contact-form form-success" id="formSuccess" style="display:none">
+          <div>
+            <div class="check">✓</div>
+            <h3>Message received</h3>
+            <p>Thanks — our operations team will be in touch within one working day.</p>
+            <button id="sendAgain">Send another</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
